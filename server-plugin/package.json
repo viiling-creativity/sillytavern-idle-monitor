@@ -1,0 +1,7 @@
+{
+  "name": "sillytavern-idle-monitor-server",
+  "version": "1.0.0",
+  "description": "SillyTavern server plugin that writes the latest active Unix timestamp to /tmp/st_last_active",
+  "main": "index.js",
+  "private": true
+}

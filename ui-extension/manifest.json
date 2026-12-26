@@ -1,0 +1,11 @@
+{
+  "display_name": "Idle Monitor",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "VIILing",
+  "version": "1.0.0",
+  "homePage": "https://github.com/viiling-creativity/sillytavern-idle-monitor",
+  "auto_update": false
+}
